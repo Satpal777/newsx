@@ -1,5 +1,11 @@
 # NewsX
 
+## Preview
+
+[![NewsX homepage with the outlined title and scroll control](screenshots/preview.jpg)](screenshots/preview.jpg)
+
+The screenshot shows the first viewport of the local Next.js development server.
+
 NewsX is a minimal news landing experience built with Next.js and Tailwind CSS.
 
 The current homepage uses a bold sketch-inspired visual system with crisp borders,
